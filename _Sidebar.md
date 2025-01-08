@@ -1,3 +1,3 @@
-[[Home]]
-* [[Meta Quest]]
-* [[Memo]]
+* [[Home]]
+  * [[Meta Quest]]
+  * [[Memo]]
